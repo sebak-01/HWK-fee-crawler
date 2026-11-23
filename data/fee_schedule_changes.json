@@ -455,5 +455,41 @@
     "previous_url": "https://www.hwkhalle.de/wp-content/uploads/Gebuehrenverzeichnis-1.pdf",
     "new_url": "https://www.hwkhalle.de/wp-content/uploads/Gebuehrenverzeichnis-1.pdf",
     "detected_at": "2026-11-09T02:32:46+00:00Z"
+  },
+  {
+    "slug": "hwk-oberfranken",
+    "name": "Handwerkskammer für Oberfranken",
+    "previous_date": "2026-08-26",
+    "new_date": null,
+    "previous_url": "https://www.hwk-oberfranken.de/downloads/gebuehrenordnung-und-gebuehrenverzeichnis-72,1016.pdf",
+    "new_url": null,
+    "detected_at": "2026-11-23T03:39:35+00:00Z"
+  },
+  {
+    "slug": "hwk-ff",
+    "name": "Handwerkskammer Frankfurt/Oder - Region Ostbrandenburg",
+    "previous_date": "2026-01-31",
+    "new_date": null,
+    "previous_url": "https://www.hwk-ff.de/wp-content/uploads/2023/12/2016-06-Gebuehrenordnung.pdf",
+    "new_url": null,
+    "detected_at": "2026-11-23T03:39:35+00:00Z"
+  },
+  {
+    "slug": "hwk-hannover",
+    "name": "Handwerkskammer Hannover",
+    "previous_date": null,
+    "new_date": null,
+    "previous_url": "https://www.hwk-hannover.de/artikel/neue-gebuehrenordnung-fuer-die-eintragung-in-die-lehrlingsrolle-23,0,7962.html",
+    "new_url": null,
+    "detected_at": "2026-11-23T03:39:35+00:00Z"
+  },
+  {
+    "slug": "hwk-leipzig",
+    "name": "Handwerkskammer zu Leipzig",
+    "previous_date": "2026-02-05",
+    "new_date": null,
+    "previous_url": "https://www.hwk-leipzig.de/downloads/gebuehrenverzeichnis-der-handwerkskammer-zu-leipzig-stand-dezember-2025-3,3307.pdf",
+    "new_url": "https://www.hwk-leipzig.de/downloads/gebuehrenverzeichnis-der-handwerkskammer-zu-leipzig-stand-dezember-2025-3,3307.pdf",
+    "detected_at": "2026-11-23T03:39:35+00:00Z"
   }
 ]
