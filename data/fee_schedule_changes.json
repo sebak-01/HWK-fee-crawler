@@ -554,5 +554,32 @@
     "previous_url": "https://www.hwk-karlsruhe.de/downloads/gebuehrenverzeichnis-in-der-derzeit-gueltigen-fassung-63,20.pdf",
     "new_url": "https://www.hwk-karlsruhe.de/downloads/gebuehrenverzeichnis-in-der-fassung-ab-dem-01-01-2027-63,1550.pdf",
     "detected_at": "2026-12-07T04:10:26+00:00Z"
+  },
+  {
+    "slug": "hwk-chemnitz",
+    "name": "Handwerkskammer Chemnitz",
+    "previous_date": "2026-07-06",
+    "new_date": "2026-12-17",
+    "previous_url": "https://www.hwk-chemnitz.de/fileadmin/user_upload/Top_nav/Ueber-uns/Rechtsgrundlagen/260630_Geb%C3%BChrenverzeichnis_03-2026_G.pdf",
+    "new_url": "https://www.hwk-chemnitz.de/fileadmin/user_upload/Top_nav/Ueber-uns/Rechtsgrundlagen/Geb%C3%BChrenverzeichnis_10-2026.pdf",
+    "detected_at": "2026-12-21T01:59:08+00:00Z"
+  },
+  {
+    "slug": "hwk-kassel",
+    "name": "Handwerkskammer Kassel",
+    "previous_date": "2025-11-10",
+    "new_date": "2024-09-26",
+    "previous_url": "https://www.hwk-kassel.de/fileadmin/downloads/6._Ueber_uns/6.5_Beitraege_Gebuehren/Gebuehrenverzeichnis_2025.pdf",
+    "new_url": "https://www.hwk-kassel.de/fileadmin/downloads/6._Ueber_uns/6.5_Beitraege_Gebuehren/Geb%C3%BChrenverzeichnis_2017.pdf",
+    "detected_at": "2026-12-21T01:59:08+00:00Z"
+  },
+  {
+    "slug": "hwk-ulm",
+    "name": "Handwerkskammer Ulm",
+    "previous_date": "2025-12-10",
+    "new_date": null,
+    "previous_url": "https://www.hwk-ulm.de/wp-content/uploads/Gebuehrenverzeichnis-Stand-10.12.2025-1.pdf",
+    "new_url": "https://www.hwk-ulm.de/wp-content/uploads/Gebuehrenverzeichnis-Stand-10.12.2025-1.pdf",
+    "detected_at": "2026-12-21T01:59:08+00:00Z"
   }
 ]

@@ -1,11 +1,11 @@
 {
   "summary": {
-    "run_at": "2026-12-14T10:38:36+00:00Z",
+    "run_at": "2026-12-21T01:59:08+00:00Z",
     "total_chambers": 53,
-    "positive_findings": 48,
-    "missing": 5,
+    "positive_findings": 47,
+    "missing": 6,
     "link_not_found": 1,
-    "date_undetermined": 3
+    "date_undetermined": 4
   },
   "results": [
     {
@@ -16,7 +16,7 @@
       "last_updated": "2026-01-15",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:27:56+00:00Z",
+      "checked_at": "2026-12-21T01:48:31+00:00Z",
       "error": null
     },
     {
@@ -27,7 +27,7 @@
       "last_updated": "2026-07-06",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:28:14+00:00Z",
+      "checked_at": "2026-12-21T01:48:49+00:00Z",
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "last_updated": "2025-12-18",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:28:27+00:00Z",
+      "checked_at": "2026-12-21T01:49:02+00:00Z",
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "last_updated": "2025-12-22",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:28:29+00:00Z",
+      "checked_at": "2026-12-21T01:49:05+00:00Z",
       "error": null
     },
     {
@@ -60,7 +60,7 @@
       "last_updated": "2026-08-26",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:28:48+00:00Z",
+      "checked_at": "2026-12-21T01:49:23+00:00Z",
       "error": null
     },
     {
@@ -71,7 +71,7 @@
       "last_updated": "2026-03-16",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:29:06+00:00Z",
+      "checked_at": "2026-12-21T01:49:41+00:00Z",
       "error": null
     },
     {
@@ -82,7 +82,7 @@
       "last_updated": "2025-12-19",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:29:25+00:00Z",
+      "checked_at": "2026-12-21T01:50:00+00:00Z",
       "error": null
     },
     {
@@ -93,7 +93,7 @@
       "last_updated": "2026-03-18",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:29:27+00:00Z",
+      "checked_at": "2026-12-21T01:50:02+00:00Z",
       "error": null
     },
     {
@@ -104,18 +104,18 @@
       "last_updated": "2026-01-26",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:29:30+00:00Z",
+      "checked_at": "2026-12-21T01:50:05+00:00Z",
       "error": null
     },
     {
       "slug": "hwk-chemnitz",
       "name": "Handwerkskammer Chemnitz",
       "website": "https://www.hwk-chemnitz.de",
-      "fee_schedule_url": "https://www.hwk-chemnitz.de/fileadmin/user_upload/Top_nav/Ueber-uns/Rechtsgrundlagen/260630_Geb%C3%BChrenverzeichnis_03-2026_G.pdf",
-      "last_updated": "2026-07-06",
-      "detection_method": "pdf_metadata",
+      "fee_schedule_url": "https://www.hwk-chemnitz.de/fileadmin/user_upload/Top_nav/Ueber-uns/Rechtsgrundlagen/Geb%C3%BChrenverzeichnis_10-2026.pdf",
+      "last_updated": "2026-12-17",
+      "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:29:40+00:00Z",
+      "checked_at": "2026-12-21T01:50:15+00:00Z",
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "last_updated": "2007-09-12",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:30:03+00:00Z",
+      "checked_at": "2026-12-21T01:50:39+00:00Z",
       "error": null
     },
     {
@@ -137,7 +137,7 @@
       "last_updated": "2026-01-16",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:30:19+00:00Z",
+      "checked_at": "2026-12-21T01:50:54+00:00Z",
       "error": null
     },
     {
@@ -148,7 +148,7 @@
       "last_updated": "2026-11-24",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:30:29+00:00Z",
+      "checked_at": "2026-12-21T01:51:04+00:00Z",
       "error": null
     },
     {
@@ -159,7 +159,7 @@
       "last_updated": "2026-07-16",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:30:39+00:00Z",
+      "checked_at": "2026-12-21T01:51:14+00:00Z",
       "error": null
     },
     {
@@ -170,7 +170,7 @@
       "last_updated": "2025-06-27",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:30:52+00:00Z",
+      "checked_at": "2026-12-21T01:51:27+00:00Z",
       "error": null
     },
     {
@@ -181,7 +181,7 @@
       "last_updated": "2026-07-16",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:30:55+00:00Z",
+      "checked_at": "2026-12-21T01:51:30+00:00Z",
       "error": null
     },
     {
@@ -192,7 +192,7 @@
       "last_updated": "2025-11-24",
       "detection_method": "pdf_text",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:31:09+00:00Z",
+      "checked_at": "2026-12-21T01:51:42+00:00Z",
       "error": null
     },
     {
@@ -203,7 +203,7 @@
       "last_updated": "2026-01-31",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:31:28+00:00Z",
+      "checked_at": "2026-12-21T01:52:02+00:00Z",
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "last_updated": "2026-04-29",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:31:59+00:00Z",
+      "checked_at": "2026-12-21T01:52:32+00:00Z",
       "error": null
     },
     {
@@ -225,7 +225,7 @@
       "last_updated": "2026-05-08",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:32:16+00:00Z",
+      "checked_at": "2026-12-21T01:52:49+00:00Z",
       "error": null
     },
     {
@@ -236,7 +236,7 @@
       "last_updated": "2026-03-27",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:32:33+00:00Z",
+      "checked_at": "2026-12-21T01:53:05+00:00Z",
       "error": null
     },
     {
@@ -247,7 +247,7 @@
       "last_updated": "2026-01-02",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:32:36+00:00Z",
+      "checked_at": "2026-12-21T01:53:08+00:00Z",
       "error": null
     },
     {
@@ -258,7 +258,7 @@
       "last_updated": null,
       "detection_method": null,
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:32:47+00:00Z",
+      "checked_at": "2026-12-21T01:53:19+00:00Z",
       "error": "Datum konnte nicht bestimmt werden"
     },
     {
@@ -269,7 +269,7 @@
       "last_updated": "2026-02-05",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:32:53+00:00Z",
+      "checked_at": "2026-12-21T01:53:25+00:00Z",
       "error": null
     },
     {
@@ -280,7 +280,7 @@
       "last_updated": "2025-11-20",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:32:56+00:00Z",
+      "checked_at": "2026-12-21T01:53:28+00:00Z",
       "error": null
     },
     {
@@ -291,7 +291,7 @@
       "last_updated": "2026-04-02",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:33:06+00:00Z",
+      "checked_at": "2026-12-21T01:53:38+00:00Z",
       "error": null
     },
     {
@@ -302,18 +302,18 @@
       "last_updated": "2026-11-19",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:33:17+00:00Z",
+      "checked_at": "2026-12-21T01:53:49+00:00Z",
       "error": null
     },
     {
       "slug": "hwk-kassel",
       "name": "Handwerkskammer Kassel",
       "website": "https://www.hwk-kassel.de",
-      "fee_schedule_url": "https://www.hwk-kassel.de/fileadmin/downloads/6._Ueber_uns/6.5_Beitraege_Gebuehren/Gebuehrenverzeichnis_2025.pdf",
-      "last_updated": "2025-11-10",
+      "fee_schedule_url": "https://www.hwk-kassel.de/fileadmin/downloads/6._Ueber_uns/6.5_Beitraege_Gebuehren/Geb%C3%BChrenverzeichnis_2017.pdf",
+      "last_updated": "2024-09-26",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:33:33+00:00Z",
+      "checked_at": "2026-12-21T01:54:05+00:00Z",
       "error": null
     },
     {
@@ -324,7 +324,7 @@
       "last_updated": "2026-01-13",
       "detection_method": "pdf_text",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:33:44+00:00Z",
+      "checked_at": "2026-12-21T01:54:14+00:00Z",
       "error": null
     },
     {
@@ -335,7 +335,7 @@
       "last_updated": "2026-02-23",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:33:56+00:00Z",
+      "checked_at": "2026-12-21T01:54:25+00:00Z",
       "error": null
     },
     {
@@ -346,7 +346,7 @@
       "last_updated": "2025-08-28",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:33:58+00:00Z",
+      "checked_at": "2026-12-21T01:54:28+00:00Z",
       "error": null
     },
     {
@@ -357,7 +357,7 @@
       "last_updated": "2026-02-05",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:34:01+00:00Z",
+      "checked_at": "2026-12-21T01:54:31+00:00Z",
       "error": null
     },
     {
@@ -368,7 +368,7 @@
       "last_updated": "2025-09-09",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:34:04+00:00Z",
+      "checked_at": "2026-12-21T01:54:34+00:00Z",
       "error": null
     },
     {
@@ -379,7 +379,7 @@
       "last_updated": "2026-08-12",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:34:16+00:00Z",
+      "checked_at": "2026-12-21T01:54:44+00:00Z",
       "error": null
     },
     {
@@ -390,7 +390,7 @@
       "last_updated": "2026-08-07",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:34:19+00:00Z",
+      "checked_at": "2026-12-21T01:54:47+00:00Z",
       "error": null
     },
     {
@@ -401,7 +401,7 @@
       "last_updated": "2075-12-10",
       "detection_method": "pdf_text",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:34:37+00:00Z",
+      "checked_at": "2026-12-21T01:55:06+00:00Z",
       "error": null
     },
     {
@@ -412,7 +412,7 @@
       "last_updated": "2026-10-23",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:34:52+00:00Z",
+      "checked_at": "2026-12-21T01:55:21+00:00Z",
       "error": null
     },
     {
@@ -423,7 +423,7 @@
       "last_updated": "2026-01-15",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:35:09+00:00Z",
+      "checked_at": "2026-12-21T01:55:36+00:00Z",
       "error": null
     },
     {
@@ -434,7 +434,7 @@
       "last_updated": null,
       "detection_method": null,
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:35:11+00:00Z",
+      "checked_at": "2026-12-21T01:55:39+00:00Z",
       "error": "Datum konnte nicht bestimmt werden"
     },
     {
@@ -445,7 +445,7 @@
       "last_updated": "2022-05-31",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:35:13+00:00Z",
+      "checked_at": "2026-12-21T01:55:41+00:00Z",
       "error": null
     },
     {
@@ -456,7 +456,7 @@
       "last_updated": "2026-01-01",
       "detection_method": "pdf_text",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:35:27+00:00Z",
+      "checked_at": "2026-12-21T01:55:55+00:00Z",
       "error": null
     },
     {
@@ -467,7 +467,7 @@
       "last_updated": null,
       "detection_method": null,
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:35:49+00:00Z",
+      "checked_at": "2026-12-21T01:56:17+00:00Z",
       "error": "Gebührenverzeichnis-Link nicht gefunden"
     },
     {
@@ -478,7 +478,7 @@
       "last_updated": "2025-09-23",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:36:15+00:00Z",
+      "checked_at": "2026-12-21T01:56:43+00:00Z",
       "error": null
     },
     {
@@ -489,7 +489,7 @@
       "last_updated": "2026-08-31",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:36:18+00:00Z",
+      "checked_at": "2026-12-21T01:56:46+00:00Z",
       "error": null
     },
     {
@@ -500,7 +500,7 @@
       "last_updated": "2026-07-28",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:36:36+00:00Z",
+      "checked_at": "2026-12-21T01:57:04+00:00Z",
       "error": null
     },
     {
@@ -511,7 +511,7 @@
       "last_updated": "2026-06-01",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:36:50+00:00Z",
+      "checked_at": "2026-12-21T01:57:18+00:00Z",
       "error": null
     },
     {
@@ -522,7 +522,7 @@
       "last_updated": "2025-10-17",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:37:05+00:00Z",
+      "checked_at": "2026-12-21T01:57:32+00:00Z",
       "error": null
     },
     {
@@ -538,7 +538,7 @@
         "teil_iii": "180.00",
         "teil_iv": "180.00"
       },
-      "checked_at": "2026-12-14T10:37:20+00:00Z",
+      "checked_at": "2026-12-21T01:57:50+00:00Z",
       "error": null
     },
     {
@@ -549,7 +549,7 @@
       "last_updated": "2025-10-14",
       "detection_method": "http_header",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:37:24+00:00Z",
+      "checked_at": "2026-12-21T01:57:54+00:00Z",
       "error": null
     },
     {
@@ -560,7 +560,7 @@
       "last_updated": "2026-01-20",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:37:58+00:00Z",
+      "checked_at": "2026-12-21T01:58:28+00:00Z",
       "error": null
     },
     {
@@ -568,11 +568,11 @@
       "name": "Handwerkskammer Ulm",
       "website": "https://www.hwk-ulm.de",
       "fee_schedule_url": "https://www.hwk-ulm.de/wp-content/uploads/Gebuehrenverzeichnis-Stand-10.12.2025-1.pdf",
-      "last_updated": "2025-12-10",
-      "detection_method": "pdf_text",
+      "last_updated": null,
+      "detection_method": null,
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:38:17+00:00Z",
-      "error": null
+      "checked_at": "2026-12-21T01:58:49+00:00Z",
+      "error": "Datum konnte nicht bestimmt werden"
     },
     {
       "slug": "hwk-wiesbaden",
@@ -582,7 +582,7 @@
       "last_updated": "2026-09-18",
       "detection_method": "pdf_metadata",
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:38:20+00:00Z",
+      "checked_at": "2026-12-21T01:58:52+00:00Z",
       "error": null
     },
     {
@@ -593,7 +593,7 @@
       "last_updated": null,
       "detection_method": null,
       "fee_amounts": null,
-      "checked_at": "2026-12-14T10:38:34+00:00Z",
+      "checked_at": "2026-12-21T01:59:06+00:00Z",
       "error": "Datum konnte nicht bestimmt werden"
     }
   ]
